@@ -1,0 +1,507 @@
+:root{
+   --pink: #d9829f;
+   --dark-pink: #a84f70;
+   --light-pink: #f9e6eb;
+   --cream: #fffaf7;
+   --dark: #38252d;
+   --white: #ffffff;
+
+}
+
+    *{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+body{
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--cream);
+    color: var(--dark);
+}
+
+button, a {
+    cursor: pointer;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: white;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.logo {
+    color: #bd7185;
+    font-size: 28px;
+}
+
+.logo span {
+    color: #333;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #bd7185;
+}
+
+#menuToggle {
+    display: none;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 7%;
+    gap: 35px;
+    background: #ffe9ee;
+}
+
+.hero-text {
+    max-width: 450px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #9d536b;
+}
+
+.hero p {
+    margin: 20px 0;
+}
+
+.hero img {
+    width: 45%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #bd7185;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Sections */
+.about, .featured, .newsletter, .contact, .shop {
+    padding: 55px 7%;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Products */
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.product img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product h3 {
+    margin-top: 12px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.product button,
+.newsletter button {
+    background: #bd7185;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin-top: 12px;
+    border-radius: 5px;
+}
+
+/* Newsletter */
+.newsletter {
+    background: #ffe9ee;
+}
+
+.newsletter input, #search {
+    padding: 12px;
+    width: 100%;
+    max-width: 350px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.newsletter label, .shop label {
+    display: block;
+    font-weight: bold;
+}
+
+/* Shop */
+.shop-heading {
+    text-align: center;
+    padding: 55px 15px;
+    background: #ffe9ee;
+}
+
+.filters {
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    padding: 10px 18px;
+    margin: 5px;
+    border: none;
+    background: #bd7185;
+    color: white;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #bd7185;
+    color: white;
+}
+
+/* Mobile responsive design */
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 100%;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #menuToggle {
+        display: block;
+        border: none;
+        background: none;
+        font-size: 25px;
+    }
+
+    .navbar ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 75px;
+        right: 0;
+        background: white;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .navbar ul.show {
+        display: flex;
+    }
+}
+
+@media (max-width: 480px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+
+/* PEACHES & CO SHOP PAGE */
+
+.shop-hero {
+    background: linear-gradient(135deg, #f9dfe0, #fff0e5, #f5d4d0);
+    text-align: center;
+    padding: 90px 20px;
+    border-radius: 0 0 45px 45px;
+}
+
+.eyebrow {
+    color: #a65f68;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.shop-hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    color: #573b3d;
+    margin: 20px 0;
+}
+
+.shop-hero h1 span {
+    color: #c47780;
+    font-style: italic;
+}
+
+.shop-hero p {
+    color: #795b5d;
+    line-height: 1.8;
+}
+
+
+.shop-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: #ad6873;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.shop-button:hover {
+    background: #75434c;
+    transform: translateY(-3px);
+}
+
+.shop-categories {
+    text-align: center;
+    padding: 55px 20px 25px;
+}
+
+.shop-categories h2,
+.section-heading h2 {
+    color: #573b3d;
+    font-size: 30px;
+}
+
+.category-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.category-list a {
+    text-decoration: none;
+    color: #87545d;
+    background: #f9e8e6;
+    padding: 12px 22px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+
+.category-list a:hover {
+    background: #ad6873;
+    color: white;
+}
+
+.products-section {
+    padding: 45px 6%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background: #fffafa;
+    border: 1px solid #f1dddd;
+    padding: 15px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(120, 70, 70, 0.08);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(120, 70, 70, 0.15);
+}
+
+.product-image {
+    background: #f9e9e6;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-image img{
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-category {
+    color: #ad6873;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 18px;
+
+}
+
+.product-card h3 {
+    color: #573b3d;
+    font-size: 17px;
+}
+
+.product-price {
+    color: #a65f68;
+    font-weight: bold;
+}
+
+@media (max-width: 850px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-hero {
+        padding: 65px 15px;
+    }
+}
+
+/* BEAUTIFUL NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #fffaf7;
+    box-shadow: 0 3px 15px rgba(168, 79, 112, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* LOGO */
+.logo {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: bold;
+    color: #a84f70;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #38252d;
+    font-style: italic;
+}
+
+/* NAVIGATION LINKS */
+.navbar .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+.navbar .nav-links a {
+    color: #38252d;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+.navbar .nav-links a:hover,
+.navbar .nav-links a.active {
+    color: #d9829f;
+}
+
+/* UNDERLINE EFFECT */
+.navbar .nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #d9829f;
+    bottom: -7px;
+    left: 0;
+    transition: 0.3s ease;
+}
+
+.navbar .nav-links a:hover::after,
+.navbar .nav-links a.active::after {
+    width: 100%;
+}
+
+/* SHOP BUTTON */
+.nav-button {
+    background: #d9829f;
+    color: white !important;
+    padding: 12px 23px;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.nav-button:hover {
+    background: #a84f70;
+    transform: translateY(-2px);
+}

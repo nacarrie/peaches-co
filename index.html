@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peaches & Co.</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    </head>
+
+
+    
+<body>
+
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Peaches & Co.</a>
+
+            <button id="menuToggle" aria-label="Toggle menu">☰</button>
+            
+
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            
+        </ul>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+    <section class="products" id="products">
+        <p class="eyebrow">OUR COLLECTION</p>
+        <h2>Shop Our Latest Collection</h2>
+        <div class="product-grid" id="product-grid">
+            <!-- Products will be dynamically inserted here -->
+        </div>
+
+
+        <img  
+          src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1000" alt="Peaches & Co. "
+        alt="Peaches & Co. Beauty Products" class="product-image">
+    </section>
+
+    <section id="about" class="about">
+    <h2>About Peaches & Co.</h2>
+    <p>
+        Peaches & Co. is your destination for quality beauty
+        products. We believe beauty should be simple,
+        affordable and enjoyable.
+    </p>
+</section>
+
+<section class="featured">
+    <h2>Our Featured Products</h2>
+
+    <div class="products">
+
+        <article class="product">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500"
+                 alt="Daily Glow skincare serum">
+            <h3>Daily Glow Serum</h3>
+            <p>GH₵85</p>
+            <button class="add-to-cart" data-name="Daily Glow Serum" data-price="85">Add to Cart</button>
+        </article>
+
+        <article class="product">
+            <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=500"
+                 alt="Pink lipstick">
+            <h3>Clinique Lipstick</h3>
+            <p>GH₵60</p>
+            <button class="add-to-cart" data-name="Clinique Lipstick" data-price="60">Add to Cart</button>
+        </article>
+
+        <article class="product">
+            <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=500"
+                 alt="Beauty cream product">
+            <h3>Soft Skin Cream</h3>
+            <p>GH₵72</p>
+            <button class="add-to-cart" data-name="Soft Skin Cream" data-price="72">Add to Cart</button>
+        </article>
+
+        <article class="product">
+            <img src="images/THE make-up brush set.jpg"
+                 alt="Makeup brush set">
+            <h3>Makeup Brush Set</h3>
+            <p>GH₵120</p>
+            <button class="add-to-cart" data-name="Makeup Brush Set" data-price="120">Add to Cart</button>
+        </article>
+
+        <article class="product">
+            <img src="images/Tom Ford Vanilla Sex Eau de Parfum _ Cozy Vanilla Perfume.jpg"
+                 alt="Luxury Perfume">
+            <h3>Luxury Perfume</h3>
+            <p>GH₵450</p>
+            <button class="add-to-cart" data-name="Luxury Perfume" data-price="150">Add to Cart</button>
+        </article>
+
+    </div>
+</section>
+
+<section class="newsletter">
+    <h2>Join Our Beauty Community</h2>
+
+    <form id="newsletterForm">
+        <label for="email">Email Address</label>
+        <input type="email" id="email"
+               placeholder="Enter your email" required>
+
+        <button type="submit">Subscribe</button>
+        <p id="message" aria-live="polite"></p>
+    </form>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>+233 24 123 4567 for any assistance</p>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; <span id="year"></span> Peaches & Co. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
